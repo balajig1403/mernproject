@@ -22,8 +22,8 @@ The main objective of this project is to reduce manual work and make library man
 
 ## 🛠️ Technologies Used
 
-- Frontend: HTML, CSS, JavaScript
-- Backend: Node.js
+- Frontend: React.js
+- Backend: Express.js, Node.js
 - Database: MongoDB
 - Version Control: Git and GitHub
 
@@ -75,7 +75,7 @@ library-manager/
 
 ## 👨‍💻 Author
 
-**Your Name**
+AIDS-A
 
 ## 📄 License
 
